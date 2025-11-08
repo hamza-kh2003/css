@@ -1,0 +1,112 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(to right, #7d16ff, #d814a8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  padding: 50px 20px 50px 20px;
+  border-radius: 30px;
+}
+
+h1 {
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.email {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(235, 235, 235);
+  width: 280px;
+  border-radius: 20px;
+  gap: 1px;
+  padding-left: 6px;
+  margin-bottom: 15px;
+}
+
+.email input {
+  border: none;
+  width: 100%;
+  outline: none;
+  background-color: transparent;
+  padding: 10px;
+}
+
+.password {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(235, 235, 235);
+  width: 280px;
+  border-radius: 20px;
+  gap: 1px;
+  padding-left: 6px;
+  margin-bottom: 15px;
+}
+
+.password input {
+  border: none;
+  width: 100%;
+  outline: none;
+  background-color: transparent;
+  padding: 10px;
+}
+
+.submit-button {
+  background-color: #02e05b;
+  color: white;
+  border: none;
+  width: 100%;
+  border-radius: 20px;
+  padding: 10px;
+  font-weight: 700;
+  margin-bottom: 39px;
+}
+
+.account-recovery {
+  text-align: center;
+  font-size: small;
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+.account-recovery a {
+  color: #02e05b;
+  text-decoration: none;
+}
+
+.signup-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-link span {
+  font-size: small;
+  color: #02e05b;
+  font-weight: bold;
+}
+
+.signup-link a {
+  color: #02e05b;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: small;
+}

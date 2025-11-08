@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.logo-container {
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.form {
+  box-shadow: -1px 0px 8px 6px #bfbac542;
+  padding: 20px;
+}
+
+.update {
+  font-size: small;
+  color: rgb(51, 51, 51);
+  padding-right: 50px;
+  margin-top: 6px;
+  margin-bottom: 18px;
+}
+
+input[type="email"] {
+  width: 100%;
+  padding: 9px;
+  border-radius: 4px;
+  outline: none;
+  border: 1px solid grey;
+  margin-bottom: 17px;
+}
+
+.password {
+  border: 1px solid grey;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+  margin-bottom: 11px;
+}
+.password input {
+  border: none;
+  flex: 1;
+  outline: none;
+  padding: 9px;
+  border-radius: 4px;
+}
+
+.password span {
+  color: #0a66c2;
+  padding-right: 9px;
+  font-weight: bold;
+  font-size: smaller;
+}
+
+.forgot-password {
+  color: #0a66c2;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: small;
+}
+input[type="submit"] {
+  margin-top: 17px;
+  width: 100%;
+  padding: 11px;
+  border-radius: 20px;
+  border: none;
+  background-color: #0a66c2;
+  color: white;
+  font-weight: bold;
+}
+
+.or {
+  text-align: center;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  border-radius: 20px;
+  align-items: center;
+  padding: 8px;
+  border: none;
+  gap: 8px;
+  border: 1px solid grey;
+  background-color: transparent;
+}
+
+button a {
+  text-decoration: none;
+  color: rgb(77, 77, 77);
+}
+
+.new {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.new a {
+  text-decoration: none;
+  color: #0a66c2;
+  font-weight: bold;
+}

@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1abc9c;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container {
+  background-color: rgb(255, 255, 255);
+  padding: 30px 80px 30px 80px;
+  width: 440px;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 300;
+  margin-bottom: 7px;
+}
+
+label[for="username"] {
+  color: #1abc9c;
+  padding-left: 6px;
+}
+
+input[type="text"] {
+  width: 100%;
+  border-top: none;
+  border-right: none;
+  border-left: none;
+  border-bottom: 1px solid rgb(156, 156, 156);
+  outline: none;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+label[for="password"] {
+  color: #1abc9c;
+  padding-left: 6px;
+}
+
+input[type="password"] {
+  width: 100%;
+  border-top: none;
+  border-right: none;
+  border-left: none;
+  border-bottom: 1px solid rgb(156, 156, 156);
+  outline: none;
+  padding: 8px;
+  margin-bottom: 15px;
+}
+
+input[type="submit"] {
+  width: 100%;
+  padding: 11px;
+  background-color: #1abc9c;
+  border: 1px solid gray;
+  color: white;
+  font-weight: bolder;
+  font-size: large;
+  border-radius: 4px;
+}
+
+a {
+  display: block;
+  text-align: center;
+  margin-top: 25px;
+  text-decoration: none;
+  color: rgb(80, 80, 80);
+}

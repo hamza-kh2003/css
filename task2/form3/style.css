@@ -1,0 +1,91 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom left, #38b9a2, #8ed7aa);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.form-container {
+  padding: 57px;
+  background-color: white;
+  border-radius: 6px;
+  width: 540px;
+}
+
+h1 {
+  text-align: center;
+  padding: 1px 10px 1px 10px;
+  color: #0d8074;
+  font-weight: 500;
+}
+
+input[type="text"] {
+  margin-top: 42px;
+  width: 100%;
+  padding: 24px 24px 24px 15px;
+  outline: none;
+  border: 1px solid rgb(190, 190, 190);
+}
+
+input[type="password"] {
+  margin-top: 39px;
+  width: 100%;
+  padding: 24px 24px 24px 15px;
+  outline: none;
+  border: 1px solid rgb(190, 190, 190);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 7px;
+}
+
+.check label {
+  color: rgb(77, 77, 77);
+}
+
+.submit-button {
+  display: flex;
+  justify-content: center;
+}
+
+.submit-button input {
+  padding: 17px 30px 17px 30px;
+  background-color: #0b847a;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  margin-top: 2px;
+}
+
+.forgot-password {
+  text-align: center;
+  margin-top: 27px;
+  color: rgb(77, 77, 77);
+}
+
+.forgot-password a {
+  color: #0d8074;
+  text-decoration: none;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 9px;
+  color: rgb(77, 77, 77);
+}
+
+.signup a {
+  color: #0d8074;
+  text-decoration: none;
+}
