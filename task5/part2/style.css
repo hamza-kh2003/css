@@ -1,0 +1,58 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #ffffcd;
+  padding: 7px;
+}
+
+h1 {
+  padding: 13px 0 15px 0;
+}
+
+.box {
+  background-color: #ffffff;
+  padding: 7px 7px 20px 7px;
+  max-width: 68%;
+  margin-bottom: 18px;
+  border: 1px solid grey;
+}
+
+h2 {
+  padding: 20px 0 20px 0;
+}
+
+.box-3 {
+  color: red;
+  border: 1px dashed red;
+}
+
+.box-3 p {
+  border: 1px dashed red;
+}
+
+.m-1,
+.m-2,
+.m-4 {
+  background-color: #fbc999;
+  padding: 1px 3px;
+  font-weight: bold;
+}
+
+.m-3,
+.m-5 {
+  background-color: #fcfd92;
+  padding: 1px 3px;
+  font-weight: bold;
+}
+
+.m-6,
+.m-7 {
+  background-color: #fcfd92;
+  color: red;
+  font-weight: bold;
+}

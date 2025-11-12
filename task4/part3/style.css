@@ -1,0 +1,77 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.form-container {
+  width: 700px;
+  background-color: #1cbcfd;
+  padding: 25px;
+  border-radius: 9px;
+  -webkit-box-shadow: 0px 3px 8px -1px rgba(66, 68, 90, 1);
+  -moz-box-shadow: 0px 3px 8px -1px rgba(66, 68, 90, 1);
+  box-shadow: 0px 3px 8px -1px rgba(66, 68, 90, 1);
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  font-weight: 100;
+  font-size: 1.7rem;
+  margin-bottom: 18px;
+}
+
+input[name="name"] {
+  width: 100%;
+  border: none;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 3px;
+  outline: none;
+}
+
+input[name="email"] {
+  width: 100%;
+  border: none;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 3px;
+  outline: none;
+}
+
+input[name="number"] {
+  width: 100%;
+  border: none;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 3px;
+  outline: none;
+}
+
+textArea {
+  width: 100%;
+  border: none;
+  border-radius: 3px;
+  outline: none;
+  height: 190px;
+  padding: 6px;
+}
+
+input[type="submit"] {
+  background-color: #0d57bb;
+  color: white;
+  border: none;
+  padding: 10px 20px 10px 20px;
+  font-size: large;
+  border-radius: 10px;
+  margin-top: 3px;
+}

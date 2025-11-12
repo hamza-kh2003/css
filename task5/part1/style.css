@@ -1,0 +1,40 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #ff7ffe;
+  padding-left: 12px;
+}
+
+h1 {
+  padding: 20px 0 20px 0;
+}
+
+.p-1,
+.p-2 {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  margin-bottom: 13px;
+}
+
+.p {
+  background-color: #eaeaec;
+  width: 350px;
+  height: 150px;
+  overflow: hidden;
+}
+
+.a {
+  border-bottom: 2px solid black;
+  border-top: 2px solid black;
+  font-weight: bold;
+  height: 55px;
+  overflow: auto;
+  padding-top: 3px;
+  margin-bottom: 13px;
+}

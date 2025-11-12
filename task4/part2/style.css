@@ -1,0 +1,111 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #a2caff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.form-container {
+  background-color: #ffffff;
+  padding: 19px;
+  border-radius: 23px;
+  width: 500px;
+}
+
+h1 {
+  color: #59779f;
+  font-weight: 500;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  margin-top: 12px;
+  margin-bottom: 20px;
+  color: #506881;
+}
+
+.name {
+  margin-bottom: 12px;
+}
+
+.name label {
+  color: #506881;
+}
+.name input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 7px;
+  border: 1px solid #a2caff;
+  margin-top: 2px;
+  outline: none;
+}
+
+.email {
+  margin-bottom: 12px;
+}
+
+.email label {
+  color: #506881;
+}
+.email input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 7px;
+  border: 1px solid #a2caff;
+  margin-top: 2px;
+  outline: none;
+}
+
+.password {
+  margin-bottom: 12px;
+}
+
+.password label {
+  color: #506881;
+}
+.password input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 7px;
+  border: 1px solid #a2caff;
+  margin-top: 2px;
+  outline: none;
+}
+.repeat-password {
+  margin-bottom: 13px;
+}
+
+.repeat-password label {
+  color: #506881;
+}
+.repeat-password input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 7px;
+  border: 1px solid #a2caff;
+  margin-top: 2px;
+  outline: none;
+}
+
+.submit-button {
+  text-align: center;
+}
+
+.submit-button input {
+  background-color: #44aaff;
+  color: white;
+  border: none;
+  padding: 11px 24px 11px 24px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
